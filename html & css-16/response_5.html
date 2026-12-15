@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .container{
+                display:flex;
+                gap:10px;
+
+            }
+            .box{
+                flex:1;
+                background-color: aquamarine;
+                padding: 20px;
+            }
+
+            /*mobile view*/
+            @media (max-width: 768px) {
+                .container{
+                    flex-direction: column;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+        <div class="box">MENU</div>
+        <div class="box">CONTENT</div>
+        <div class="box">SIDEBAR</div>
+        </div>
+    </body>
+</html>
